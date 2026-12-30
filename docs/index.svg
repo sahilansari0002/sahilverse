@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 125" width="440" height="125">
+<defs><linearGradient id="bg"><stop stop-color="#10090b"/><stop offset=".55" stop-color="#1c0c10"/><stop offset="1" stop-color="#461212"/></linearGradient></defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.float{animation:f 3s ease-in-out infinite}.go{animation:g 2.6s ease infinite}.pulse{animation:p 2s ease-in-out infinite}.bar{transform-box:fill-box;transform-origin:center bottom;animation:b 2s ease-in-out infinite}.scan{animation:s 4s ease-in-out infinite}
+@keyframes f{50%{transform:translateY(-7px)}}@keyframes g{35%{transform:translate(5px,-5px)}}@keyframes p{50%{opacity:.32}}@keyframes b{50%{transform:scaleY(.45)}}@keyframes s{50%{transform:translateX(130px)}}
+}</style>
+<rect x="0" y="0" width="440" height="125" rx="16" fill="url(#bg)"/><path transform="translate(24 62) skewX(-5)" fill="#fff5ec" d="M9.2 0L1.7 0L1.7-37.8L9.2-37.8L9.2-24.3L12.8-24.3L12.8-37.8L20.3-37.8L20.3 0L12.8 0L12.8-17.1L9.2-17.1L9.2 0ZM34.4 0L26.9 0L26.9-30.6L22.4-30.6L22.4-37.8L38.9-37.8L38.9-30.6L34.4-30.6L34.4 0ZM47.9 0L41.0 0L41.0-37.8L52.6-37.8L55.7-14.8L58.9-37.8L70.5-37.8L70.5 0L63.6 0L63.6-27.2L59.3 0L52.5 0L47.9-27.2L47.9 0ZM89.2 0L73.9 0L73.9-37.8L81.4-37.8L81.4-6.4L89.2-6.4L89.2 0Z"/><text x="25" y="99" font-family="Arial,sans-serif" font-size="24" fill="#e6d4d1">Content + contact</text><g class="pulse" style="animation-delay:0s"><circle cx="365" cy="49" r="8" fill="#bc9cff"/></g><g class="go" style="animation-delay:0s"><path d="M389 60l24 -24m-23 0h23v23" stroke="#fff5ec" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></svg>

@@ -5,45 +5,44 @@
 </p>
 
 <p align="center">
-  <a href="#selected-work">Selected work</a> &nbsp; ✦ &nbsp;
-  <a href="#behind-the-motion">Behind the motion</a> &nbsp; ✦ &nbsp;
-  <a href="#run-locally">Run locally</a> &nbsp; ✦ &nbsp;
+  <a href="#work">Projects</a> &nbsp; ✦ &nbsp;
+  <a href="#motion">Inside the site</a> &nbsp; ✦ &nbsp;
+  <a href="#setup">Local setup</a> &nbsp; ✦ &nbsp;
   <a href="https://www.linkedin.com/in/sahilansari0002/">LinkedIn ↗</a>
 </p>
 
-## Selected work
+<a name="work"></a>
+<img src="docs/work.svg" width="100%" alt="01. Selected work">
 
-I’m **Sahil Ali**, a full stack Java developer from Akola, India. I built this portfolio around a simple idea. What if you could watch the page put itself together?
+<a href="https://hireflow-sahil-ali.compassionatehorn32.chatgpt.site"><img src="docs/hire.svg" width="100%" alt="Open HireFlow to review applications and schedule interviews"></a>
+<a href="https://petzoneakola.netlify.app"><img src="docs/pet.svg" width="100%" alt="Open Pet Zone to browse pets for adoption or make a donation"></a>
+<a href="https://rupeestrackerbysahilansari.netlify.app"><img src="docs/rupee.svg" width="100%" alt="Open Rupee to set a budget and track spending"></a>
+<a href="https://brain-buzzz.netlify.app"><img src="docs/brain.svg" width="100%" alt="Open BrainBuzz to choose an age group and take a quiz"></a>
+<a href="https://weathersforecaster.netlify.app"><img src="docs/weather.svg" width="100%" alt="Open Weather Forecast to check wind, humidity and the city forecast"></a>
 
-On the live site, 24 cursors gather around my photo, then split up to draw the layout. Hit **Replay** to watch it again, or turn off **Cursors** and go straight to the work.
+<details>
+<summary><strong>View source code for all five projects</strong></summary>
 
-### [HireFlow ↗](https://hireflow-sahil-ali.compassionatehorn32.chatgpt.site)
+[HireFlow](https://github.com/sahilansari0002/HireFlow) · [Pet Zone](https://github.com/sahilansari0002/PetZone) · [Rupee](https://github.com/sahilansari0002/Rupee) · [BrainBuzz](https://github.com/sahilansari0002/BrainBuzz) · [Weather Forecast](https://github.com/sahilansari0002/weatherforecast)
 
-My featured project follows a job application from both sides of the hiring process. Candidates can submit a résumé and track applications. Recruiters can review matches and schedule interviews.
+</details>
 
-[Try HireFlow](https://hireflow-sahil-ali.compassionatehorn32.chatgpt.site) · [Explore the code](https://github.com/sahilansari0002/HireFlow)
+<a name="motion"></a>
+<img src="docs/motion.svg" width="100%" alt="02. Behind the motion">
 
-| Project | What you can do | Source |
-| --- | --- | --- |
-| [**Pet Zone ↗**](https://petzoneakola.netlify.app) | Browse pets for adoption, support donations and explore pet products. | [Code](https://github.com/sahilansari0002/PetZone) |
-| [**Rupee ↗**](https://rupeestrackerbysahilansari.netlify.app) | Set a budget and see where your money goes. | [Code](https://github.com/sahilansari0002/Rupee) |
-| [**BrainBuzz ↗**](https://brain-buzzz.netlify.app) | Pick an age group and test yourself with a quiz. | [Code](https://github.com/sahilansari0002/BrainBuzz) |
-| [**Weather Forecast ↗**](https://weathersforecaster.netlify.app) | Look up a city’s forecast, wind speed and humidity. | [Code](https://github.com/sahilansari0002/weatherforecast) |
+**What if you could watch a page put itself together?** On my [live portfolio](https://sahil-ali-java-portfolio.compassionatehorn32.chatgpt.site), 24 cursors circle my photo, then split up to draw the layout. Hit **Replay** to watch again or switch **Cursors** off to explore at your own pace.
 
-## Behind the motion
+<p align="center">
+<a href="index.html"><img width="49%" src="docs/index.svg" alt="HTML content and contact form"></a>
+<a href="style.css"><img width="49%" src="docs/style.svg" alt="CSS layout and effects"></a><br>
+<a href="pointer.js"><img width="49%" src="docs/pointer.svg" alt="Pointer movement in JavaScript"></a>
+<a href="script.js"><img width="49%" src="docs/script.svg" alt="Carousel and demo interactions in JavaScript"></a>
+</p>
 
-The portfolio runs entirely in the browser with HTML, CSS and vanilla JavaScript. Drag or swipe through the project carousel, pause on a card, or open a demo to see how the project works.
+<a name="setup"></a>
+<img src="docs/setup.svg" width="100%" alt="03. Run locally">
 
-| Inside the site | Where to look |
-| --- | --- |
-| Portrait, project cards, career timeline and Web3Forms contact form | [index.html](index.html) |
-| Red typography, responsive layouts and hover effects | [style.css](style.css) |
-| Pointer movement and animation | [pointer.js](pointer.js) |
-| Page interactions and carousel controls | [script.js](script.js) |
-
-## Run locally
-
-With repository access and Python 3 installed, run these commands in a terminal.
+With repository access and Python 3, you can run the site without a build step.
 
 ```sh
 git clone https://github.com/sahilansari0002/Sahilalirepo.git
@@ -51,16 +50,19 @@ cd Sahilalirepo
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [localhost:8000](http://localhost:8000). On Windows, use `py` if `python` isn’t available. No package installation or build step is required.
+Open [localhost:8000](http://localhost:8000). On Windows, try `py` if `python` isn’t available.
 
-> **Contact form**  
-> To receive messages in your own inbox, replace the Web3Forms `access_key` in [index.html](index.html) before testing the form.
+<details>
+<summary><strong>Configure the Web3Forms contact form</strong></summary>
 
----
+Replace the Web3Forms `access_key` in [index.html](index.html) with your own key before testing. Messages will go to the inbox associated with that key.
+
+</details>
+
+<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/connect.svg" width="100%" alt="Let's connect on LinkedIn"></a>
 
 <p align="center">
-  <strong>Sahil Ali</strong> &nbsp; ✦ &nbsp;
-  <a href="https://github.com/sahilansari0002">GitHub</a> &nbsp; ✦ &nbsp;
-  <a href="https://www.linkedin.com/in/sahilansari0002/">LinkedIn</a> &nbsp; ✦ &nbsp;
-  <a href="CREDITS.md">Design &amp; photo credits</a>
+  <a href="https://github.com/sahilansari0002">Sahil Ali on GitHub</a> &nbsp; ✦ &nbsp;
+  <a href="CREDITS.md">Design &amp; photo credits</a> &nbsp; ✦ &nbsp;
+  <a href="#work">Back to projects ↑</a>
 </p>
