@@ -1,0 +1,1 @@
+Portfolio for Sahil Ali. Layout, CSS and cursor animations adapted from Vaishnavi Chaudhari’s portfolio at https://vaishnavichaudhari.web.app/. Portrait and event photographs from https://sahilportfolios.netlify.app/. Project cards use illustrative mockups.

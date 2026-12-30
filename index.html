@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Sahil Ali | Full Stack Java Developer</title><meta name="description" content="Sahil Ali, Java developer from Akola. Explore HireFlow, Android development, web apps and awards."><link rel="icon" href="assets/avatar.webp"><link rel="preload" as="image" href="assets/avatar.webp" fetchpriority="high">
+<meta name="theme-color" content="#0a0506">
+<link rel="preload" href="assets/fonts/Anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/sahil-2.jpg">
+<script>
+if(!location.hash || location.hash==='#home'){
+ document.documentElement.classList.add('intro');
+ if('scrollRestoration' in history)history.scrollRestoration='manual';
+ setTimeout(()=>document.documentElement.classList.remove('intro'),5000)
+}
+</script>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<span id="pointerHalo" hidden aria-hidden="true"></span>
+<button type="button" id="cursorSwitch" aria-label="Animated cursors" aria-pressed="false" title="Toggle animated cursors"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2L21 13L13 14L9 22Z"/></svg><span>Cursors</span><i></i></button>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="lenses"></defs></svg>
+<div id="crew" aria-hidden="true"></div>
+<div class="idleCrew" aria-hidden="true"><i>Java</i><i>React</i><i>SQL</i><i>Spring</i></div>
+<button id="replay" title="Replay cursor intro" aria-label="Replay cursor intro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2 7M3 3v8h8"/></svg><span>Replay</span></button>
+<div id="intro" hidden aria-hidden="true"><b aria-hidden="true"><img src="assets/avatar.webp" width="1672" height="941" alt="" fetchpriority="high"></b><small>SAHIL ALI</small></div>
+<i id="progress" aria-hidden="true"></i>
+<i id="progress2" aria-hidden="true"></i>
+
+<nav aria-label="Main" data-build="Menu"><b aria-hidden="true"><img src="assets/avatar.webp" width="1672" height="941" alt="" fetchpriority="high"></b><a href="#home">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+
+<main>
+<section id="home">
+  <div class="floor" aria-hidden="true"></div>
+  <div class="title" aria-hidden="true" data-build="Title">PORTFOLIO</div>
+<div class="figure"><img class="person" data-build="Photo" src="assets/sahil-2.jpg" width="1024" height="1024" alt="Sahil Ali in a black suit"></div>
+  <div class="left">
+    <div data-build="Name"><p class="hello">Hello, I'm</p><h1>Sahil <br>Ali<em>.</em></h1></div>
+<p class="role" data-build="Text">Full Stack<br>Java Developer</p>
+<p data-build="Text">I build web applications with Spring Boot, React and PostgreSQL.</p>
+    <p class="row" data-build="Buttons"><a class="btn" href="#work">View projects</a><a class="btn line" href="#contact">Contact me</a></p>
+  </div>
+  <div class="right">
+    <a class="card feature" href="#hireflow" data-build="Card"><p><span>Featured project</span><span>Akola, India</span></p><h2>HireFlow</h2><p>From resume screening to interview scheduling, built with Spring Boot, React and Supabase.</p></a>
+<div class="card stat" data-build="Card"><b data-count="177">177</b>Cloud badges</div>
+    <div class="card stat" data-build="Card"><b data-count="5">5</b>projects</div>
+    <div class="card stat" data-build="Card"><b data-count="2">2</b>featured internships</div>
+  </div>
+  <div class="marquee"><ul><li>Java</li><li>Spring Boot</li><li>React</li><li>PostgreSQL</li><li>JavaScript</li><li>Supabase</li><li>Android</li><li>Git</li><li>Oracle</li><li>SQL</li></ul></div>
+</section>
+
+<section id="about" class="pad two">
+  <div>
+    <p class="tag" data-build="Text">01 / About</p>
+    <h2 class="small" data-build="Heading">Background &amp; approach</h2>
+<dl data-build="Details"><dt>Degree</dt><dd>BCA, SGBAU</dd><dt>Home</dt><dd>Akola, Maharashtra</dd><dt>Speaks</dt><dd>English, Hindi, Marathi</dd><dt>Focus</dt><dd>Full stack Java development</dd></dl>
+    <figure class="desk" data-build="Photo"><div><img src="assets/about.webp?v=4" width="941" height="1672" alt="Sahil Ali in sunglasses and a white polo" loading="lazy"></div></figure>
+  </div>
+  <div>
+<p id="story" data-build="Text">I started with <em>Android apps.</em> Today I build both sides of a web application, from the <em>React interface</em> you click to the <em>Java code</em> that handles the request.</p>
+<p class="more" data-build="Text">While building HireFlow, I kept coming back to one question. Once someone applies, who should see their resume? I built separate views for applicants and recruiters, with private storage and a PDF preview for people who have access.</p>
+  </div>
+</section>
+
+<section id="intern" class="pad">
+  <p class="tag" data-build="Text">02 / Internships</p>
+  <div class="head"><h2 class="huge" data-build="Heading">My<br><em>internships.</em></h2><p data-build="Text">Two stops along the way, from debugging mobile apps to working with Python.</p></div>
+  <div class="cards big jobs">
+<article class="card" data-build="Internship"><i>Mar to May 2025</i><h3>Python Intern</h3><ul class="did"><li>Completed a remote Python internship with Infosys Springboard.</li><li>Practised breaking problems into reusable functions.</li></ul><ul class="tags"><li>Python</li><li>Programming</li></ul></article>
+<article class="card" data-build="Internship"><i>May to Jun 2024</i><h3>Android Developer Intern</h3><ul class="did"><li>Worked with senior developers at iBase Electrosoft LLP on mobile apps.</li><li>Reviewed code and helped debug application issues.</li></ul><ul class="tags"><li>Android</li><li>Java</li></ul></article>
+  </div>
+</section>
+
+<section id="work" class="pad">
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="tag" data-build="Text">03 / Selected work</p>
+  <div class="head"><h2 class="huge" data-build="Heading">Things I've<br><em>built.</em></h2><p data-build="Text">Drag the cards to explore. Open a live app or read its code on GitHub below.</p></div>
+  <div class="ring" id="ring" role="group" aria-label="Five projects in a circle" data-build="Projects">
+    <canvas id="orbit" aria-hidden="true"></canvas>
+<article class="card pc" tabindex="0" role="button"><img src="0.svg" width="900" height="560" alt="HireFlow illustration"><h3>HireFlow</h3><p>Track applications and schedule interviews in separate candidate and recruiter portals.</p><ul class="tags"><li>Java</li><li>React</li><li>Supabase</li></ul></article>
+<article class="card pc" tabindex="0" role="button"><img src="1.svg" width="900" height="560" alt="Pet Zone illustration"><h3>Pet Zone</h3><p>Browse pets, fill out adoption forms and support animal care through donations.</p><ul class="tags"><li>React</li><li>Supabase</li></ul></article>
+<article class="card pc" tabindex="0" role="button"><img src="2.svg" width="900" height="560" alt="Rupee illustration"><h3>Rupee</h3><p>Log expenses, set a budget and review spending on an analytics dashboard.</p><ul class="tags"><li>React</li><li>TypeScript</li></ul></article>
+<article class="card pc" tabindex="0" role="button"><img src="3.svg" width="900" height="560" alt="BrainBuzz illustration"><h3>BrainBuzz</h3><p>Pick an age group and level, play a quiz and review your results.</p><ul class="tags"><li>React</li><li>TypeScript</li></ul></article>
+<article class="card pc" tabindex="0" role="button"><img src="4.svg" width="900" height="560" alt="Weather App illustration"><h3>Weather App</h3><p>Check wind, humidity and local weather by city.</p><ul class="tags"><li>TypeScript</li><li>React</li></ul></article>
+  </div>
+<div class="carouselControls"><button class="line" id="prev" aria-label="Previous project">←</button><button class="line" id="pause">Pause rotation</button><button class="line" id="nextProject" aria-label="Next project">→</button></div>
+  <div class="tiles" id="tiles">
+<article class="tile" id="hireflow"><div class="stage"><p><b>2</b>portals, one hiring process</p></div><h3>HireFlow</h3><p>Track applications and schedule interviews in separate candidate and recruiter portals.</p><ul class="tags"><li>Java</li><li>React</li><li>Supabase</li></ul><div class="row"><a class="btn line" href="https://hireflow-sahil-ali.compassionatehorn32.chatgpt.site" target="_blank" rel="noopener">Open app ↗</a><a class="repo" href="https://github.com/sahilansari0002/HireFlow" target="_blank" rel="noopener" aria-label="View HireFlow source on GitHub">GitHub ↗</a><button class="open" aria-expanded="false" aria-controls="demo0">Try the demo</button></div></article>
+<article class="tile"><div class="stage"><p><b>3</b>ways to help pets</p></div><h3>Pet Zone</h3><p>Browse pets, fill out adoption forms and support animal care through donations.</p><ul class="tags"><li>React</li><li>Supabase</li></ul><div class="row"><a class="btn line" href="https://petzoneakola.netlify.app" target="_blank" rel="noopener">Open app ↗</a><a class="repo" href="https://github.com/sahilansari0002/PetZone" target="_blank" rel="noopener" aria-label="View PetZone source on GitHub">GitHub ↗</a><button class="open" aria-expanded="false" aria-controls="demo1">Try the demo</button></div></article>
+<article class="tile"><div class="stage"><p><b>1</b>view of your spending</p></div><h3>Rupee</h3><p>Log expenses, set a budget and review spending on an analytics dashboard.</p><ul class="tags"><li>React</li><li>TypeScript</li></ul><div class="row"><a class="btn line" href="https://rupeestrackerbysahilansari.netlify.app" target="_blank" rel="noopener">Open app ↗</a><a class="repo" href="https://github.com/sahilansari0002/Rupee" target="_blank" rel="noopener" aria-label="View Rupee source on GitHub">GitHub ↗</a><button class="open" aria-expanded="false" aria-controls="demo2">Try the demo</button></div></article>
+<article class="tile"><div class="stage"><p><b>Q+A</b>interactive quizzes</p></div><h3>BrainBuzz</h3><p>Pick an age group and level, play a quiz and review your results.</p><ul class="tags"><li>React</li><li>TypeScript</li></ul><div class="row"><a class="btn line" href="https://brain-buzzz.netlify.app" target="_blank" rel="noopener">Open app ↗</a><a class="repo" href="https://github.com/sahilansari0002/BrainBuzz" target="_blank" rel="noopener" aria-label="View BrainBuzz source on GitHub">GitHub ↗</a></div></article>
+<article class="tile"><div class="stage"><p><b>1</b>city search</p></div><h3>Weather App</h3><p>Check wind, humidity and local weather by city.</p><ul class="tags"><li>TypeScript</li><li>React</li></ul><div class="row"><a class="btn line" href="https://weathersforecaster.netlify.app" target="_blank" rel="noopener">Open app ↗</a><a class="repo" href="https://github.com/sahilansari0002/weatherforecast" target="_blank" rel="noopener" aria-label="View weatherforecast source on GitHub">GitHub ↗</a></div></article>
+</div>
+<div class="demo" id="demo0" hidden><h3>HireFlow • Sample application</h3><p id="status" aria-live="polite">Java Developer · Applied</p><div class="row"><button id="next">Shortlist candidate</button><button id="reset" class="line">Reset</button></div></div>
+<div class="demo" id="demo1" hidden><h3>Pet Zone • Find a companion</h3><div class="row"><button id="cats">Cats</button><button id="dogs">Dogs</button></div><p id="pets" aria-live="polite">Choose a pet type to see sample profiles.</p></div>
+<div class="demo" id="demo2" hidden><h3>Rupee • Daily budget</h3><label>Spending from ₹1,000 <input type="range" min="0" max="1000" value="340" id="cost"></label><p id="balance" aria-live="polite">₹340 spent · ₹660 left</p></div></section>
+
+<section id="skills" class="pad">
+  <p class="tag" data-build="Text">04 / Capabilities</p>
+  <div class="head"><h2 class="huge" data-build="Heading">The<br><em>toolkit.</em></h2><p data-build="Text">Java and Spring Boot on the server, React in the browser and SQL underneath.</p></div>
+  <div class="cards big">
+<article class="card" data-build="Card"><i>/01</i><h3>Java development</h3><p>I use Java to model how jobs, candidates and interviews fit together.</p><ul class="tags"><li>Core Java</li><li>Advanced Java</li></ul></article>
+<article class="card" data-build="Card"><i>/02</i><h3>Backend</h3><p>I connect browser requests to application services through a Spring Boot gateway.</p><ul class="tags"><li>Spring Boot</li><li>REST</li></ul></article>
+<article class="card" data-build="Card"><i>/03</i><h3>Frontend</h3><p>I build responsive forms, application trackers and dashboards.</p><ul class="tags"><li>React</li><li>JavaScript</li><li>CSS</li></ul></article>
+<article class="card" data-build="Card"><i>/04</i><h3>Databases</h3><p>I use SQL to store and query records across related tables.</p><ul class="tags"><li>PostgreSQL</li><li>Oracle</li><li>SQL</li></ul></article>
+<article class="card" data-build="Card"><i>/05</i><h3>Authentication</h3><p>I separate applicant and recruiter permissions and protect resume files.</p><ul class="tags"><li>Supabase Auth</li><li>Storage</li></ul></article>
+<article class="card" data-build="Card"><i>/06</i><h3>Android</h3><p>I worked on mobile features, code reviews and debugging at iBase.</p><ul class="tags"><li>Java</li><li>Android</li><li>Git</li></ul></article>
+  </div>
+</section>
+
+<section id="record" class="pad two">
+  <div>
+    <p class="tag" data-build="Text">05 / Track record</p>
+    <h2 class="huge" data-build="Heading">Awards &amp;<br><em>recognition.</em></h2>
+    <div class="score"><p class="mega" data-build="Number"><b data-count="1" data-end=" lakh">1 lakh</b></p>
+<p data-build="Text">rupees in prize money at the MSINS Startup Innovation Challenge in 2024.</p></div>
+  </div>
+  <ol>
+<li data-build="Row"><div><h3>Reliance Foundation Scholar</h3><p>₹1.5 lakh scholarship during my BCA.</p></div><b>2022–25</b></li>
+<li data-build="Row"><div><h3>Google Cloud Gen AI Quiz</h3><p>APAC edition, top five finish.</p></div><b>Top 5</b></li>
+  </ol>
+</section>
+
+<section id="certificates" class="pad">
+  <h2 class="huge" data-build="Heading">My <em>highlights.</em></h2>
+  <div class="cards certs">
+<article class="card" data-build="Certificate"><button class="see" data-title="Startup Innovation Challenge" aria-label="Enlarge Startup Innovation Challenge"><img src="assets/1-lakh.jpg" loading="lazy" alt="Startup Innovation Challenge"></button><i>MSINS • 2024</i><h3>Startup Innovation Challenge</h3><p>Receiving the ₹1 lakh prize.</p></article>
+<article class="card" data-build="Certificate"><button class="see" data-title="Google Cloud Community Day" aria-label="Enlarge Google Cloud Community Day"><img src="assets/pune.jpg" loading="lazy" alt="Google Cloud Community Day"></button><i>Pune • 2024</i><h3>Google Cloud Community Day</h3><p>Social media contest winner.</p></article>
+<article class="card" data-build="Certificate"><button class="see" data-title="Unstoppable Aspirant" aria-label="Enlarge Unstoppable Aspirant"><img src="assets/unstoppable-.jpg" loading="lazy" alt="Unstoppable Aspirant"></button><i>Aspire Institute • 2025</i><h3>Unstoppable Aspirant</h3><p>Awarded on 26 January 2025.</p></article>
+  </div>
+  <p class="row" data-build="Buttons"><a class="btn" href="https://www.linkedin.com/in/sahilansari0002/" target="_blank" rel="noopener">View on LinkedIn</a></p>
+</section>
+
+<section class="pad two note-row">
+  <div><h2 class="huge" data-build="Heading">One job.<br><em>Two views.</em></h2><p data-build="Text">A recruiter needs a shortlist. An applicant wants to know where they stand. Building HireFlow meant following the same application from both sides.</p></div>
+<blockquote data-build="Note">What should each person see when the status changes?</blockquote>
+</section>
+
+<section id="journey" class="pad">
+  <p class="tag" data-build="Text">06 / Journey</p>
+  <div class="head"><h2 class="huge" data-build="Heading">My<br><em>journey.</em></h2><p data-build="Text">From studying computer applications in Akola to building HireFlow.</p></div>
+  <div class="road"><canvas id="path" aria-hidden="true"></canvas><ul>
+<li><i></i><div class="card" data-build="Milestone"><b>2022</b><h3>BCA in Akola</h3><p>Started my degree at Smt. Maherbano College, affiliated with Sant Gadge Baba Amravati University.</p></div></li>
+<li><i></i><div class="card" data-build="Milestone"><b>2024</b><h3>Android development</h3><p>Joined iBase Electrosoft as an intern and explored Google Cloud through Arcade labs.</p></div></li>
+<li><i></i><div class="card" data-build="Milestone"><b>2025</b><h3>Graduation</h3><p>Completed my BCA and began full stack Java training at Naresh IT in Hyderabad.</p></div></li>
+<li><i></i><div class="card" data-build="Milestone"><b>2026</b><h3>HireFlow</h3><p>Built and deployed my recruitment platform. I’m looking for my first full-time Java developer role.</p></div></li>
+  </ul></div>
+</section>
+
+<section id="connect" class="pad">
+  <h2 class="huge" data-build="Heading">Find me <em>here.</em></h2>
+  <ul class="orbs">
+    <li data-build="LinkedIn"><a class="btn line round linkedin" href="https://www.linkedin.com/in/sahilansari0002/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="5" r="2.4"/><path d="M3 9h4v12H3zM9.5 9h3.8v1.7c.7-1.2 2-2 3.8-2 3.3 0 4.4 2 4.4 5.2V21h-4v-6.4c0-1.6-.5-2.6-1.9-2.6-1.5 0-2.1 1.1-2.1 2.6V21h-4z"/></svg></a><h3>LinkedIn</h3><p>Connect with me</p></li>
+    <li data-build="GitHub"><a class="btn line round github" href="https://github.com/Sahilansari0002" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><h3>GitHub</h3><p>Browse my repositories</p></li>
+    <li data-build="Instagram"><a class="btn line round instagram" href="https://www.instagram.com/SahilAnsari0002" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/></g><circle cx="17.6" cy="6.4" r="1.5"/></svg></a><h3>Instagram</h3><p>@SahilAnsari0002</p></li>
+  </ul>
+</section>
+
+<section class="strip" aria-hidden="true"><div class="marquee"><ul><li>Java</li><li>Spring Boot</li><li>React</li><li>PostgreSQL</li><li>JavaScript</li><li>Supabase</li><li>Android</li><li>Git</li><li>Oracle</li><li>SQL</li></ul></div></section>
+
+<section id="contact" class="pad two">
+  <div>
+    <p class="tag" data-build="Text">07 / Contact</p>
+    <h2 class="huge" data-build="Heading">Let's build<br><em>something smart.</em></h2>
+    <p data-build="Text">I'm open to entry-level Java and full stack developer roles.</p>
+    <div class="reach"><a class="card" data-build="Card" href="https://wa.me/918956741978" target="_blank" rel="noopener"><span><strong>Chat on WhatsApp</strong><small>Send me a message</small></span></a>
+      <a class="card" id="gmail" data-build="Card" href="mailto:Sahilali57254@gmail.com?subject=Hello%20Sahil"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285f4" d="M2 6.5v12A1.5 1.5 0 0 0 3.5 20H7v-8.5z"/><path fill="#34a853" d="M17 20h3.5a1.5 1.5 0 0 0 1.5-1.5v-12l-5 5z"/><path fill="#fbbc04" d="M17 5.7v5.8l5-3.8V6.5c0-2-2.2-3-3.7-1.8z"/><path fill="#ea4335" d="M7 11.5V5.7l5 3.8 5-3.8v5.8l-5 3.8z"/><path fill="#c5221f" d="M2 6.5v1.2l5 3.8V5.7L5.7 4.7C4.2 3.5 2 4.5 2 6.5z"/></svg><span><strong>Send an email</strong><small>Sahilali57254@gmail.com</small></span></a>
+    </div>
+    <p class="row" data-build="Buttons"><button class="line" id="copy">Copy my email</button><button class="line" id="cv"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M6 10V7a6 6 0 0 1 12 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm3 0h6V7a3 3 0 0 0-6 0z"/></svg>Resume</button></p>
+    <p class="row social" data-build="Links"><a class="btn line round linkedin" href="https://www.linkedin.com/in/sahilansari0002/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="5" r="2.4"/><path d="M3 9h4v12H3zM9.5 9h3.8v1.7c.7-1.2 2-2 3.8-2 3.3 0 4.4 2 4.4 5.2V21h-4v-6.4c0-1.6-.5-2.6-1.9-2.6-1.5 0-2.1 1.1-2.1 2.6V21h-4z"/></svg></a><a class="btn line round github" href="https://github.com/Sahilansari0002" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="btn line round instagram" href="https://www.instagram.com/SahilAnsari0002" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/></g><circle cx="17.6" cy="6.4" r="1.5"/></svg></a></p>
+    <form id="hi" class="card" data-build="Form" action="https://api.web3forms.com/submit" method="POST">
+      <h3>Send me a message</h3>
+      <input type="hidden" name="access_key" value="370cf45e-6a37-4385-afba-5ed05209dd41">
+      <input type="hidden" name="subject" value="New message from Sahil Ali’s portfolio">
+      <input type="hidden" name="from_name" value="Sahil Ali Portfolio">
+      <input type="checkbox" name="botcheck" tabindex="-1" hidden aria-hidden="true">
+      <div><label>Your name<input name="name" autocomplete="name" required maxlength="80"></label><label>Email address<input type="email" name="email" autocomplete="email" required maxlength="254"></label></div>
+      <label>Company or college (optional)<input name="company" autocomplete="organization" maxlength="100"></label>
+      <label>Message<textarea name="message" rows="4" required maxlength="2000"></textarea></label>
+      <button type="submit">Send message</button><p id="hi-done" role="status"></p>
+    </form>
+  </div>
+  <div class="team"><canvas id="team" aria-hidden="true"></canvas><p>The whole team is already here</p></div>
+</section>
+</main>
+<footer><strong aria-hidden="true">Sahil Ali</strong><div><span>© 2026 Sahil Ali</span><span id="clock">Akola, India</span><a href="#home">Back to top</a></div></footer>
+<dialog id="ask" aria-labelledby="ask-title">
+  <form id="ask-form">
+    <span class="seal"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M6 10V7a6 6 0 0 1 12 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm3 0h6V7a3 3 0 0 0-6 0z"/></svg></span>
+    <h2 id="ask-title">Permission needed</h2>
+    <p>My resume is private. Tell me who you are, and if I approve, I will send it to your email.</p>
+    <label>Your name<input name="name" autocomplete="name" required maxlength="80"></label>
+    <label>Your email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+    <label>Company and reason<input name="why" required maxlength="200"></label>
+    <div class="row"><button value="mail">Ask for permission</button><button class="line" value="gmail" id="by-gmail">Ask with Gmail</button><button class="line" type="button" id="ask-close">Close</button></div>
+    <p id="ask-done" role="status"></p>
+  </form>
+</dialog>
+<dialog id="paper" aria-label="Award photo"><img alt=""><p class="note"></p><button id="paper-close">Close</button></dialog>
+<script src="pointer.js"></script><script src="script.js?v=5"></script>
+</body>
+</html>
