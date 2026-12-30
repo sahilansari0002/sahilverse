@@ -42,11 +42,11 @@
 <a name="setup"></a>
 <img src="docs/setup.svg" width="100%" alt="03. Run locally">
 
-With repository access and Python 3, you can run the site without a build step.
+With Python 3, you can run the site without a build step.
 
 ```sh
-git clone https://github.com/sahilansari0002/Sahilalirepo.git
-cd Sahilalirepo
+git clone https://github.com/sahilansari0002/sahilverse.git
+cd sahilverse
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
