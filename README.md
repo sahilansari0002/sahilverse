@@ -39,6 +39,15 @@
 <a href="script.js"><img width="49%" src="docs/script.svg" alt="Carousel and demo interactions in JavaScript"></a>
 </p>
 
+
+
+<details>
+<summary><strong>Explore the intro animation</strong></summary>
+
+In [script.js](script.js), follow <code>intro</code> into <code>assemble</code> to see the cursors place each section. Try pressing <kbd>Esc</kbd> during the intro, then use <strong>Replay</strong> to watch it again. [pointer.js](pointer.js) handles pointer movement separately.
+
+</details>
+
 <a name="setup"></a>
 <img src="docs/setup.svg" width="100%" alt="03. Run locally">
 
